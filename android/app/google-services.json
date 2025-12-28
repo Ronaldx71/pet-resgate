@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "378270836764",
+    "project_id": "petresgate-5edd5",
+    "storage_bucket": "petresgate-5edd5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378270836764:android:ed78ab7f1add47007c17d9",
+        "android_client_info": {
+          "package_name": "com.example.pet_resgate"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "378270836764-vd6g1478dcs23rnfhlf0dqu36p1fl16i.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.pet_resgate",
+            "certificate_hash": "67e28838a52e294bca210df8afcef8481ca65c93"
+          }
+        },
+        {
+          "client_id": "378270836764-ulmus7ahkn1fa1ne74b5r20nbhrr94bf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBubyaW59a75Vx5r1g8F7t9eL-NVn__Skc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "378270836764-ulmus7ahkn1fa1ne74b5r20nbhrr94bf.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "378270836764-qug47bq7gmnf9gj6b9k0f689dtqasgda.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.petResgate"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
